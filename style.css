@@ -1,0 +1,274 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+}
+
+main{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    background: rgb(245, 245, 245);
+}
+.container{
+    display: flex;
+    gap: .5rem;
+    width: 40%;
+    height: 40%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    align-items: center;
+    justify-content: space-between;
+}
+.arrows{
+    height: 100%;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: -.3rem;
+    border-radius: 12px;
+}
+.arrows h5{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    scale: .8;
+    font-size: 1.5rem;
+    cursor: pointer;
+    user-select: none;
+}
+.arrows h5:active{
+    scale: .7;
+}
+
+
+.stack{
+    width: 60%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card{
+    border-radius: 12px;
+    background-color: white;
+    position: absolute;
+    width: 95%;
+    height: 96%;
+    border: 1px solid rgb(204, 202, 202);
+    padding: 1rem;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+.card:nth-child(1){
+    top: 0%;
+    z-index: 111;
+    width: 100%;
+}
+.card:nth-child(2){
+    top: 2%;
+    z-index: 99;
+    width: 99%;
+}
+.card:nth-child(3){
+    top: 4%;
+    z-index: 88;
+    width: 97%;
+}
+.pic{
+    width: 30%;
+    height: 30%;
+    margin-top: 1rem;
+    margin-left: 2rem;
+    margin-bottom: .5rem;
+}
+.pic img{
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    border-radius: 50%;
+    scale: 2.5;
+}
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: .4rem;
+}
+.flex h3{
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+.flex p{
+    font-size: .8rem;
+}
+.bc{
+    padding: .5rem;
+    border-radius: 35px;
+    text-align: center;
+    margin-top: .5rem;
+    width: 40%;
+    display: inline-block;
+}
+.br{
+    border: 1px solid red;
+}
+.bo{
+    border: 1px solid orange;
+}
+.by{
+    border: 1px solid yellow;
+}
+.bn{
+    border: 1px solid greenyellow;
+}
+
+.call{
+    padding: .5rem;
+    border-radius: 35px;
+    text-align: center;
+    margin-top: .5rem;
+    width: 40%;
+    display: inline-block;
+    background: #000;
+    color: white;
+    margin-left: .5rem;
+    cursor: pointer;
+    border: 1px solid black;
+}
+.call:hover{
+    background: #333;
+}
+.categories{
+    width: 20%;
+    height: 100%;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: .5rem;
+}
+.color{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.red{
+    background-color: red;
+}
+.orange{
+    background-color: orange;
+}
+.yellow{
+    background-color: yellow;
+}
+.green{
+    background-color: greenyellow;
+}
+
+
+.formContainer{
+    width: 40%;
+    height: 88%;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 999;
+    padding: 1rem;
+    border-radius: 12px;
+    display: none;
+}
+form{
+    width: 95%;
+    margin-top: 1rem;
+}
+.col{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    margin-bottom: 1rem;
+}
+form input{
+    padding: .5rem;
+    border-radius: 35px;
+    border: none;
+    outline-color: gray;
+    background-color: rgb(245, 245, 245);
+}
+.df{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.df div{
+    border: 1px solid;
+    padding: .3rem 1rem;
+    width: fit-content;
+    border-radius: 35px;
+}
+.df div:nth-child(1){
+    border-color: red;
+    color: red;
+}
+.df div:nth-child(2){
+    border-color: orange;
+    color: orange;
+}
+.df div:nth-child(3){
+    border-color: yellow;
+    color: rgb(211, 211, 1);
+}
+.df div:nth-child(4){
+    border-color: greenyellow;
+    color: rgb(122, 204, 0);
+}
+.btns{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    margin-top: 2rem;
+    align-items: center;
+}
+.btns button{
+    width: 90%;
+    padding: .5rem;
+    border-radius: 35px;
+    border: none;
+    cursor: pointer;
+}
+button:nth-child(1){
+    background-color: rgb(245, 245, 245);
+    color: black;
+}
+button:nth-child(1):hover{
+    background-color: rgb(228, 228, 228);
+}
+button:nth-child(2){
+    background-color: rgb(206, 2, 2);
+    color: white;
+}
+button:nth-child(2):hover{
+    background-color: rgb(173, 0, 0);
+}
+
+.btns button:active{
+    scale: .9;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="formContainer">
+            <h2>New Call</h2>
+            <form class="form" >
+                <div class="col">
+                    <label for="imgurl">Image URL</label>
+                    <input id="imgurl" type="text" placeholder="Enter Image URL" >
+                </div>
+                <div class="col">
+                    <label for="fullname">Full Name</label>
+                    <input id="fullname" type="text" placeholder="Enter Full Name" required>
+                </div>
+                <div class="col">
+                    <label for="hometown">Home Town</label>
+                    <input id="hometown" type="text" placeholder="Enter Home Town" required>
+                </div>
+                <div class="col">
+                    <label for="purpose">Purpose</label>
+                    <input id="purpose" type="text" placeholder="i.e Quick call for Interview " required>
+                </div>
+                <label for="categories">Category</label>
+                <div class="df">
+                    <div>
+                        <input id="emergency" type="radio" name="choice" value="Emergency" required>
+                        <label for="emergency">Emergency</label>
+                    </div>
+                    <div>
+                        <input id="important" type="radio" name="choice" value="Important" required>
+                        <label for="important">Important</label>
+                    </div>
+                    <div>
+                        <input id="urgent" type="radio" name="choice" value="Urgent" required>
+                        <label for="urgent">Urgent</label>
+                    </div>
+                    <div>
+                        <input id="norush" type="radio" name="choice" value="No Rush" required>
+                        <label for="norush">No Rush</label>
+                    </div>
+                </div>
+                <div class="btns">
+                    <button type="submit" >Create</button>
+                    <button type="reset" class="cancelform" >Cancel</button>
+                </div>
+            </form>
+        </div>
+        <div class="container">
+            <div class="arrows">
+                <h5 class="displayform" >+</h5>
+                <h5 class="upBtn" >↑</h5>
+                <h5 class="downBtn" >↓</h5>
+            </div>
+            <div class="stack">          
+            </div>
+            <div class="categories">
+                <div class="color red"></div>
+                <div class="color orange"></div>
+                <div class="color yellow"></div>
+                <div class="color green"></div>
+            </div>
+        </div>
+    </main>    
+
+    <script src="script.js"></script>
+</body>
+</html>
