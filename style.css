@@ -29,7 +29,7 @@ main{
     justify-content: space-between;
 }
 .arrows{
-    height: 100%;
+    height: 95%;
     width: 20%;
     display: flex;
     align-items: center;
@@ -37,11 +37,12 @@ main{
     flex-direction: column;
     gap: -.3rem;
     border-radius: 12px;
+    background-color: white;
 }
 .arrows h5{
     width: 50px;
     height: 50px;
-    background-color: white;
+    background-color: #f5f5f5;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -63,6 +64,10 @@ main{
     display: flex;
     align-items: center;
     justify-content: center;
+    background-repeat: no-repeat;
+    background-size: auto 92%;
+    background-image: url(./Assets/Empty.png);
+    background-position: center;
 }
 .card{
     border-radius: 12px;
@@ -70,7 +75,7 @@ main{
     position: absolute;
     width: 95%;
     height: 96%;
-    border: 1px solid rgb(204, 202, 202);
+    border: 1px solid #cccaca;
     padding: 1rem;
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
 }
@@ -149,24 +154,30 @@ main{
     margin-left: .5rem;
     cursor: pointer;
     border: 1px solid black;
+    text-decoration: none;
 }
 .call:hover{
-    background: #333;
+    background: #111;
 }
 .categories{
     width: 20%;
-    height: 100%;
+    height: 95%;
     border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
     gap: .5rem;
+    background-color: white;
 }
 .color{
     width: 30px;
     height: 30px;
     border-radius: 50%;
+    cursor: pointer;
+}
+.color:active{
+    scale: .8;
 }
 .red{
     background-color: red;
@@ -199,11 +210,24 @@ form{
     width: 95%;
     margin-top: 1rem;
 }
+.fFlex{
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.iFlex{
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
 .col{
     display: flex;
     flex-direction: column;
     gap: .5rem;
     margin-bottom: 1rem;
+    width: 100%;
 }
 form input{
     padding: .5rem;
@@ -271,4 +295,112 @@ button:nth-child(2):hover{
 
 .btns button:active{
     scale: .9;
+}
+.bottom-div{
+    bottom: 0%;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    padding: 1rem;
+    background-color: white;
+    box-shadow: 0 -4px 6px -1px rgba(0, 0, 0, 0.096);
+}
+.clear{
+    top: -30%;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    border-radius: 50%;
+    background-color: white;
+    padding: 1rem;
+    user-select: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    scale: 1.5;
+}
+.clear:active{
+    scale: .8;
+}
+.toast{
+    width: 40%;
+    background: #fff;
+    border-radius: 5px;
+    padding: 2rem;
+    position: absolute;
+    top: 12%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    display: none;
+}
+.toast p{
+    margin-bottom: 1.3rem;
+    line-height: 1.3;
+}
+.toast span{
+    margin: 1rem;
+    padding: 2%;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: .7rem;
+    background-color: rgb(245, 245, 245);
+}
+.toast span:active{
+    scale: .8;
+}
+@media screen and (max-width: 600px){
+    .container{
+        width: 90%;
+        height: 70%;
+        flex-direction: column ;
+    }
+    .arrows{
+    height: 10%;
+    width: 90%;
+    flex-direction: row;
+    margin-bottom: -4rem;
+}
+.stack{
+    width: 100%;
+    height: 60%;
+    }
+    .card{
+        width: 100%;
+        height: 100%;
+        padding-top: 2rem;
+    }
+    .call{
+        margin-top: 2rem;
+    }
+    .categories{
+        width: 100%;
+        height: 10%;
+        flex-direction: row;
+        margin-top: -4rem;
+    }
+    .formContainer{
+        width: 90%;
+        height: 90%;
+    }
+    form input{
+        padding: .8rem;
+        margin-top: .3rem;
+    }
+    .s{
+        width: 50%;
+    }
+    .col{
+        margin-bottom: 1.3rem;
+    }
+    .df div{
+        padding: .4rem .8rem;
+    }
+    .toast{
+    width: 80%;
+}
 }

@@ -2,8 +2,13 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="description" content="A lightweight and responsive Progressive Web App with a modern call management interface.">
+    <meta name="keywords" content="call app, call manager, PWA, progressive web app, offline app, mobile app, responsive design, contact app, web phone app, lightweight communication app">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#ffffff">
+    <link rel="shortcut icon" href="./Assets/icons/icon.png" type="image/x-icon">
+    <title>Call_Remainder</title>
+    <link rel="manifest" href="manifest.json">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,12 +17,26 @@
             <h2>New Call</h2>
             <form class="form" >
                 <div class="col">
-                    <label for="imgurl">Image URL</label>
-                    <input id="imgurl" type="text" placeholder="Enter Image URL" >
+                    <div class="iFlex" >
+                        <label for="imgurl">Image URL</label>
+                        <div class="mf">
+                            <input id="male" type="radio" name="gender" value="male" >
+                            <label for="male">Male</label>
+                            <input id="female" type="radio" name="gender"  value="female">
+                            <label for="female">Female</label>
+                        </div>
+                    </div>
+                    <input id="imgurl" type="text" placeholder="Enter Image URL or Select Gender" >
                 </div>
-                <div class="col">
+                <div class="fFlex">
+                    <div class="col s">
                     <label for="fullname">Full Name</label>
                     <input id="fullname" type="text" placeholder="Enter Full Name" required>
+                </div>
+                <div class="col s">
+                    <label for="mobileNumber">Mobile Number</label>
+                    <input id="mobileNumber" type="text" placeholder="Enter Mobile Number" required>
+                </div>
                 </div>
                 <div class="col">
                     <label for="hometown">Home Town</label>
@@ -61,13 +80,29 @@
             <div class="stack">          
             </div>
             <div class="categories">
-                <div class="color red"></div>
-                <div class="color orange"></div>
-                <div class="color yellow"></div>
-                <div class="color green"></div>
+                <div class="color red" title="Emergency" ></div>
+                <div class="color orange" title="Important" ></div>
+                <div class="color yellow" title="Urgent" ></div>
+                <div class="color green" title="No Rush" ></div>
             </div>
         </div>
+        <div class="bottom-div" >
+            <p class="clear" ><img src="./Assets/clear.svg" alt=""></p>
+        </div>
+        <div class="toast">
+            <p>You Lost All Your Cards, <br> Did You wanted?</p>
+            <span class="yes" >Yes</span>
+            <span class="no">No</span>
+        </div>
     </main>    
+
+    <script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('/Call_Remainder/service-worker.js')
+    .then(() => console.log('✅ Service Worker Registered'))
+    .catch(err => console.log('❌ SW registration failed:', err));
+}
+</script>
 
     <script src="script.js"></script>
 </body>

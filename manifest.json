@@ -1,0 +1,21 @@
+{
+  "name": "Call Reminder",
+  "short_name": "CallReminder",
+  "start_url": "/Call_Remainder/",
+  "display": "standalone",
+  "background_color": "#f5f5f5",
+  "theme_color": "#ffffff",
+  "description": "A simple call management web app",
+  "icons": [
+    {
+      "src": "./Assets/icons/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./Assets/icons/icon_2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
